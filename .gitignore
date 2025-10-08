@@ -1,0 +1,35 @@
+# Node
+node_modules
+pnpm-debug.log*
+
+# Build outputs
+dist
+.tmp
+/out-tsc
+coverage
+cdk.out
+apps/web/.next
+apps/web/out
+
+# Environment files
+.env
+.env.*
+apps/api/.env
+apps/api/.env.*
+apps/web/.env.local
+apps/web/.env.local.*
+
+# Editors
+/.idea
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Legacy boilerplate archive
+packages_apptension
